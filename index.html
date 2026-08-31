@@ -3,11 +3,12 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>🎂 Enrico’s Cake Shop</title>
+	<title>🎂 Enrico's Cake Shop</title>
 	<style>
 		body{
       font-family: Arial, sans-serif;
       background-color: #f5f2ed;
+      margin: 0;
 		}
 		header{
 			background-color: #8B5E3C;
@@ -22,6 +23,11 @@
 			background-color: #A9745B;
 			text-align: center;
 			padding: 5px;
+			margin: 0;
+			list-style: none;
+		}
+		ul li {
+			display: inline-block;
 		}
 		ul a {
       		color: white;
@@ -32,7 +38,7 @@
       		border-radius: 20px;
       	}
       	ul a:hover{
-      		background: peach;
+      		background: peachpuff;
       		color: #5C3A21;
       	}
       	div{
@@ -49,6 +55,8 @@
       		padding: 20px;
       		width: 220px;
       		border-radius: 10px;
+      		vertical-align: top;
+      		transition: transform 0.2s ease;
       	}
       	.item img {
       		width: 100%;
@@ -61,50 +69,59 @@
 </head>
 <body>
 	<header>
-		<h1>🍰 Welcome to Enrico’s Cake Shop</h1>
+		<h1>🍰 Welcome to Enrico's Cake Shop</h1>
 		<p>Soft Layers • Sweet Flavors • Pure Bliss</p>
 	</header>
 
 	<ul>
-	  <li><a href="#home">Home</a><li>
-    <li><a href="#menu">Menu</a></li>
-    <li><a href="#about">About Us</a></li>
-    <li><a href="#contact">Contact</a><li>
-    <ul>
+	  <li><a href="#home">Home</a></li>
+	  <li><a href="#menu">Menu</a></li>
+	  <li><a href="#about">About Us</a></li>
+	  <li><a href="#contact">Contact</a></li>
+	</ul>
 
-     <div id="home">
-      <h2>Welcome to Enrico's Cake Shop</h2>
-      <p>Enjoy the perfect slice of freshly baked cakes, made with love and crafted to sweeten your day.</p>
-    </div>
+	<div id="home">
+		<h2>Welcome to Enrico's Cake Shop</h2>
+		<p>Enjoy the perfect slice of freshly baked cakes, made with love and crafted to sweeten your day.</p>
+	</div>
 
-    <div id="menu">
-    	<h2>Menu</h2>
-    	<div class="item">
-    		<img src="https://sallysbakingaddiction.com/wp-content/uploads/2017/06/moist-chocolate-cupcakes-5.jpg">
-    		<h3>Chocolate Cupcake</h3>
-    		<p>Moist chocolate cupcake topped with rich, silky chocolate frosting.</p>
-    		<p>₱80</p>
-    	</div>
-    	<div class="item">
+	<div id="menu">
+		<h2>Menu</h2>
+		<div class="item">
+			<img src="https://sallysbakingaddiction.com/wp-content/uploads/2017/06/moist-chocolate-cupcakes-5.jpg" alt="Chocolate Cupcake">
+			<h3>Chocolate Cupcake</h3>
+			<p>Moist chocolate cupcake topped with rich, silky chocolate frosting.</p>
+			<p>₱80</p>
+		</div>
+		<div class="item">
+			<img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMBNklt77oabzuUdzEA0eLKsNLuBAdPv8WGwApCLhnSx6XC6ORMLGfn6T7kRtywxwcUfvoTIuNJgF4DbqY7jyEaOoPYFHALQZvCOSSStVQ" alt="Chocolate Cake">
+			<h3>Chocolate Cake</h3>
+			<p>Rich & Moist Chocolate Cake.</p>
+			<p>₱150</p>
+		</div>
+		<div class="item">
+			<img src="https://thescranline.com/wp-content/uploads/2023/06/RED-VELVET-CAKE-23-S-01.jpg" alt="Red Velvet Cake">
+			<h3>Red Velvet Cake</h3>
+			<p>Moist red cake with creamy cream cheese frosting.</p>
+			<p>₱175</p>
+		</div>
+		<div class="item">
+			<img src="https://butternutbakeryblog.com/wp-content/uploads/2021/05/new-york-style-cheesecake-square.jpg" alt="New York Style Cheesecake">
+			<h3>New York Style Cheesecake</h3>
+			<p>Dense, creamy, and rich cheesecake with a classic graham cracker crust.</p>
+			<p>₱175</p>
+		</div>
+	</div>
 
-    		<img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMBNklt77oabzuUdzEA0eLKsNLuBAdPv8WGwApCLhnSx6XC6ORMLGfn6T7kRtywxwcUfvoTIuNJgF4DbqY7jyEaOoPYFHALQZvCOSSStVQ">
-        <h3>Chocolate Cake</h3>
-        <p>Rich & Moist Chocolate Cake.</p>
-        <p>₱150</p>
-    </div>
-    	<div class="item">
-    	<img src="https://thescranline.com/wp-content/uploads/2023/06/RED-VELVET-CAKE-23-S-01.jpg">
-    	<h3>Red Velvet Cake</h3>
-    	<p>Moist red cake with creamy cream cheese frosting.</p>
-    	<p>₱175</p>
-    </div>
-    <div class="item">
-    	<img src="https://butternutbakeryblog.com/wp-content/uploads/2021/05/new-york-style-cheesecake-square.jpg">
-    	<h3>New York Style Cheesecake</h3>
-    	<p>Dense, creamy, and rich cheesecake with a classic graham cracker crust.</p>
-    	<p>₱175</p>
-    </div>
+	<div id="about">
+		<h2>About Us</h2>
+		<p>Enrico's Cake Shop bakes fresh, handcrafted cakes and pastries daily using quality ingredients and time-tested recipes.</p>
+	</div>
 
+	<div id="contact">
+		<h2>Contact</h2>
+		<p>Have a question or want to place an order? Reach out to us anytime.</p>
+	</div>
 
 </body>
 </html>
